@@ -18,13 +18,6 @@ Here are some suggestions for additional components that your project could incl
 * Include the deployed contract address so people can interact with it
 * Serve the UI from IPFS or a traditional web server
 
-## Project Requirements 
-
-The project requirements are described below.
-To see how to test the project for the required functionality, see `user_stories.md`
-
-*** 
-
 # Project Requirements
 
 ## User Interface Requirements:
