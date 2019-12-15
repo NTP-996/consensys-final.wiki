@@ -15,8 +15,8 @@ Here are some suggestions for additional components that your project could incl
 * Add functionality that allows store owners to create an auction for an individual item in their store
 * Give store owners the option to accept any ERC-20 token
 * Deploy your dApp to a testnet
-* Include the deployed contract address so people can interact with it
-* Serve the UI from IPFS or a traditional web server
+  * Include the deployed contract address so people can interact with it
+  * Serve the UI from IPFS or a traditional web server
 
 # Project Requirements
 
