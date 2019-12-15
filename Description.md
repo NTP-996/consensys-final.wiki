@@ -21,23 +21,23 @@ Here are some suggestions for additional components that your project could incl
 # Project Requirements
 
 ## User Interface Requirements:
-- [] Run the app on a dev server locally for testing/grading
+- [ ] Run the app on a dev server locally for testing/grading
 	- See `Running the Project` below. 
-- [] You should be able to visit a URL and interact with the application
+- [ ] You should be able to visit a URL and interact with the application
 	- The application will be at `http://localhost:3000/`
-- [] App recognizes current account
-- [] Sign transactions using MetaMask
+- [ ] App recognizes current account
+- [ ] Sign transactions using MetaMask
 	- Once MetaMask is configured to the application network (`localhost:8545`), users can interact with it using MetaMask
-- [] Contract state is updated
-	- [] Update reflected in UI
+- [ ] Contract state is updated
+	- [ ] Update reflected in UI
 		- See `user_stories.md`. Updates require refreshing the page.  
  
 ## Test Requirements:
-- [] Write 5 tests for each contract you wrote
+- [ ] Write 5 tests for each contract you wrote
 	- Most tests were written in Javascript, for flexibility
-	- [] Solidity 
+	- [ ] Solidity 
 		- See `/test/TestMarketplace.sol` and `/test/TestStores.sol`
-	- [] JavaScript
+	- [ ] JavaScript
 		- See `/test/marketplace.js` and `/test/stores.js`
 - [ ] Explain why you wrote those tests
 	- See `testing_rationale.md`
