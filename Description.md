@@ -20,57 +20,65 @@ Here are some suggestions for additional components that your project could incl
 
 # Project Requirements
 
+## A project README.md that explains your project
+- [ ] What does your project do?
+- [ ] How to set it up
+- - [ ] Run a local development server
+## Your project should be a truffle project
+
+- [ ] All of your contracts should be in a contracts directory
+- - [ ] Truffle compile should successfully compile contracts
+- [ ] Migration contract and migration scripts should work
+- - [ ] Truffle migrate should successfully migrate contracts to a locally running ganache-cli test blockchain on port 8545
+- [ ] All tests should be in a tests directory
+- - [ ] Running truffle test should migrate contracts and run your tests
+- [ ] Smart Contract code should be commented according to the [specs in the documentation](https://solidity.readthedocs.io/en/v0.4.21/layout-of-source-files.html#comments)
+- [ ] Create at least 5 tests for each smart contract
+- - [ ] Write a sentence or two explaining what the tests are covering, and explain why you wrote those tests
+- [ ] A development server to serve the front end interface of the application
+- - [ ] It can be something as simple as the [lite-server](https://www.npmjs.com/package/lite-server) used in the truffle pet shop tutorial
+- [ ] A document called design_pattern_decisions.md that explains why you chose to use the design patterns that you did.
+- [ ] A document called avoiding_common_attacks.md that explains what measures you took to ensure that your contracts are not susceptible to common attacks. (Module 9 Lesson 3)
+- [ ] Implement/ use a library or an EthPM package in your project
+- - [ ] If your project does not require a library or an EthPM package, demonstrate how you would do that in a contract called LibraryDemo.sol
+- [ ] Record your screen as you demo the application, showing and explaining how you included the required components.
+
 ## User Interface Requirements:
 - [ ] Run the app on a dev server locally for testing/grading
-	- See `Running the Project` below. 
 - [ ] You should be able to visit a URL and interact with the application
-	- The application will be at `http://localhost:3000/`
-- [ ] App recognizes current account
-- [ ] Sign transactions using MetaMask
-	- Once MetaMask is configured to the application network (`localhost:8545`), users can interact with it using MetaMask
-- [ ] Contract state is updated
-	- [ ] Update reflected in UI
-		- See `user_stories.md`. Updates require refreshing the page.  
- 
+- - [ ] App recognizes current account
+- - [ ] Sign transactions using MetaMask or uPort
+- - [ ] Contract state is updated
+- - [ ] Update reflected in UI
+
 ## Test Requirements:
 - [ ] Write 5 tests for each contract you wrote
-	- Most tests were written in Javascript, for flexibility
-	- [ ] Solidity 
-		- See `/test/TestMarketplace.sol` and `/test/TestStores.sol`
-	- [ ] JavaScript
-		- See `/test/marketplace.js` and `/test/stores.js`
+- - [ ] Solidity or JavaScript
 - [ ] Explain why you wrote those tests
-	- See `testing_rationale.md`
 - [ ] Tests run with truffle test
-	- Yes. See `Testing` under `Running the Project`
- 
+
 ## Design Pattern Requirements:
-- [ ] Implement emergency stop
-	- Both `Stores.sol` and `Marketplace.sol` implement the `Pausable` library from Zeppelin. 
-	- Functionality is tested at the end of `marketplace.js` and `stores.js`
+- [ ] Implement a circuit breaker (emergency stop) pattern
 - [ ] What other design patterns have you used / not used?
-	- See `design_pattern_desicions.md`
- 
-## Security Tools / Common Attacks :
+- - [ ] Why did you choose the patterns that you did?
+- - [ ] Why not others?
+
+## Security Tools / Common Attacks:
 - [ ] Explain what measures you’ve taken to ensure that your contracts are not susceptible to common attacks
-	- See `avoiding_common_attacks.md`
+ 
+## Use a library or extend a contract
+- [ ] Via EthPM or write your own
 
-## Other
-- [ ] Use a library (via EthPM)
-	- The `zeppelin` library is used (installed under `/installed_contracts/zeppelin`)
-- [ ] Smart Contract code should be commented according to the specs in [the documentation](https://solidity.readthedocs.io/en/v0.4.21/layout-of-source-files.html#comments)
-	- See `Marketplace.sol` and `Stores.sol` 
+## Deploy your smart contract(s) onto one of the test networks. Include a document called deployed_addresses.txt that describes where your contracts live (which testnet and address).
+- [ ] Students can optionally verify their source code using etherscan for the appropriate testnet [https://etherscan.io/verifyContract] (https://rinkeby.etherscan.io/verifyContract)
+- [ ] Evaluators can check the appropriate testnet etherscan at the provided addresses to verify deployment
 
-## [TODO] Stretch Requirement
-- [ ] Deploy on a test net 
-	- See `deployed_addresses.txt`
-- [ ] Integrate with an additional service, for example:
-	- [ ] IPFS
-	- [ ] uPort
-	- [ ] Ethereum Name Service
-	- [ ] Oracle
+## Stretch requirements (for bonus points, not required):
+- [ ] IPFS
+- - [ ] Users can dynamically upload documents to IPFS that are referenced via their smart contract
+- [ ] uPort
+- [ ] Ethereum Name Service
+- - [ ] A name registered on the ENS resolves to the contract, verifiable on rinkeby.etherscan.io/contract_name
+- [ ] Oracle
 
-## Full Requirements Document 
-
-Additional information about the project can be found [here](https://docs.google.com/document/d/12dsvTYtXdjecSX089rx9jO71_CTVfsseVu3ZUumHX2E/edit).
 
